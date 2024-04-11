@@ -25,4 +25,4 @@
 ![image](https://github.com/3-isekaiSSG/isekai-be/assets/49335804/f9ba9edf-34ca-47f0-8b0b-d127b577f168)
 
 
-[참고 포스팅](https://velog.io/@msung99/%ED%86%A0%ED%81%B0-%EB%B0%9C%ED%96%89%ED%9B%84-git-%EC%97%90%EB%8B%A4-push)](https://velog.io/@msung99/%ED%86%A0%ED%81%B0-%EB%B0%9C%ED%96%89%ED%9B%84-git-%EC%97%90%EB%8B%A4-push)
+[참고 포스팅](https://velog.io/@msung99/%ED%86%A0%ED%81%B0-%EB%B0%9C%ED%96%89%ED%9B%84-git-%EC%97%90%EB%8B%A4-push)
