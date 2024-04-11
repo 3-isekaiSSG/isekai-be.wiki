@@ -1,6 +1,6 @@
 Welcome to the isekai-be wiki!
 
 
-## 트러블슈팅
+## Trouble Shooting
 
-## 공부하잣
+## Study Note
