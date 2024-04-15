@@ -4,7 +4,7 @@
     <li><a href=""></a></li>
 <h3>AWS</h3>
 <ul>
-    <li><a hreft="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80">authorized_keys 파일 삭제 후 EC2 접속 불가</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80">authorized_keys 파일 삭제 후 EC2 접속 불가</a></li>
 </ul>
 <h3>BE</h3>
 <ul>
@@ -20,7 +20,7 @@
 <h3>CI|CD</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-MySQL-DB-%EC%99%B8%EB%B6%80-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C">MySQL DB 외부 접근 권한</a></li>
-    <li><a href="휴대폰 인증 발신 번호 오류">https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98">휴대폰 인증 발신 번호 오류</a></li>
 </ul>
 <h3>DB</h3>
 <ul>
