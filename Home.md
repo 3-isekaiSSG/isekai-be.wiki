@@ -1,16 +1,27 @@
-Welcome to the isekai-be wiki!
+# 이세계 쓱닷컴
 
+<p align="center">
+  <img alt="로고" src="https://github.com/KwanHoo/CNU_Brightling/assets/49335804/7d0ffc58-24ea-4ab8-8f05-d73fb12413c5" width="250" height="250">
+</p>
 
-## Trouble Shooting
-* [[AWS] authorized_keys 파일 삭제 후 EC2 접속 불가](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80)
-* [[BE] Access Denied Error](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-Access-Denied-Error)
-* [[BE] IntelliJ 자동완성 안 됨](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-IntelliJ-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EC%95%88-%EB%90%A8)
-* [[BE] JWT 서명키 크기 불충분](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-JWT-%EC%84%9C%EB%AA%85%ED%82%A4-%ED%81%AC%EA%B8%B0-%EB%B6%88%EC%B6%A9%EB%B6%84)
-* [[BE] 크롤링 capcha 차단](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-capcha-%EC%B0%A8%EB%8B%A8)
-* [[CI CD] MySQL DB 외부 접근 권한](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-MySQL-DB-%EC%99%B8%EB%B6%80-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C)
-* [[CI CD] 휴대폰 인증 발신 번호 오류
-](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98)
-* [[DB] 로컬 DB 데이터 한글 깨짐 문제](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EB%A1%9C%EC%BB%AC-DB-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C)
-* [[DB] 정책변경을 고려한 DB 설계](https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EC%A0%95%EC%B1%85%EB%B3%80%EA%B2%BD%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-DB-%EC%84%A4%EA%B3%84)
+## 1. 프로젝트 소개
 
-## Study Note
+### 🛒 프로젝트 개요
+
+> 프로젝트 팀명 : 스파로스 4기 이세계 쓱닷컴
+프로젝트 기간 : 2024.02.23 ~ 2024.04.17
+> 
+> 
+> 프로젝트 소개 : 초기 기획부터 배포까지, A부터 Z까지 전 과정을 직접 개발한 쓱닷컴 클론 프로젝트
+> 
+
+[이세계쓱닷컴](https://m.isekai-ssg.shop/)
+
+<img alt="쓱닷컴큐알" src="https://github.com/3-isekaiSSG/.github/assets/122415662/2e92b912-ec4d-4211-8b5c-c171d913ed86" width="120" height="150">
+
+## 2. 프로젝트 멤버
+
+|   **Name**   |박준표|구희영|김관호|박하윤|장미림|
+| :----------: | :-----: | :-----: | :-----: | :-----: | :-----:|
+| **Position** |팀장 <br/> 프론트엔드 <br/> 백엔드|프론트엔드|백엔드|백엔드|백엔드|
+|   **Git**    |[wnsvy7203](https://github.com/wnsvy7203)|[heeyoung](https://github.com/hi9900)|[KwanHoo](https://github.com/KwanHoo)|[hyoonpark](https://github.com/hyoonpark)|[mirimy97](https://github.com/mirimy97)|
