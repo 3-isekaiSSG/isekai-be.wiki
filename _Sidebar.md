@@ -4,20 +4,20 @@
     <li><a href=""></a></li>
 <h3>AWS</h3>
 <ul>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80">authorized_keys 파일 삭제 후 EC2 접속 불가</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80">❤️authorized_keys 파일 삭제 후 EC2 접속 불가</a></li>
 </ul>
-<h3>BE</h3>
+<h3>🧡BE</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-Access-Denied-Error">Access Denied Error</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-IntelliJ-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EC%95%88-%EB%90%A8">IntelliJ 자동완성 안 됨</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-JWT-%EC%84%9C%EB%AA%85%ED%82%A4-%ED%81%AC%EA%B8%B0-%EB%B6%88%EC%B6%A9%EB%B6%84">JWT 서명키 크기 불충분</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-capcha-%EC%B0%A8%EB%8B%A8">크롤링 capcha 차단</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-MySQL-DB-%EC%99%B8%EB%B6%80-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C">MySQL DB 외부 접근 권한</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98">휴대폰 인증 발신 번호 오류</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EB%A1%9C%EC%BB%AC-DB-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C">로컬 DB 데이터 한글 깨짐 문제</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-IntelliJ-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EC%95%88-%EB%90%A8">🧡IntelliJ 자동완성 안 됨</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-JWT-%EC%84%9C%EB%AA%85%ED%82%A4-%ED%81%AC%EA%B8%B0-%EB%B6%88%EC%B6%A9%EB%B6%84">🧡JWT 서명키 크기 불충분</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-capcha-%EC%B0%A8%EB%8B%A8">🧡크롤링 capcha 차단</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-MySQL-DB-%EC%99%B8%EB%B6%80-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C">🧡MySQL DB 외부 접근 권한</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98">🧡휴대폰 인증 발신 번호 오류</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EB%A1%9C%EC%BB%AC-DB-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B8%80-%EA%B9%A8%EC%A7%90-%EB%AC%B8%EC%A0%9C">🧡로컬 DB 데이터 한글 깨짐 문제</a></li>
 </ul>
 
-<h3>CI|CD</h3>
+<h3>💛CI|CD</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-MySQL-DB-%EC%99%B8%EB%B6%80-%EC%A0%91%EA%B7%BC-%EA%B6%8C%ED%95%9C">MySQL DB 외부 접근 권한</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI-CD%5D-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EC%9D%B8%EC%A6%9D-%EB%B0%9C%EC%8B%A0-%EB%B2%88%ED%98%B8-%EC%98%A4%EB%A5%98">휴대폰 인증 발신 번호 오류</a></li>
@@ -27,7 +27,7 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI%7CCD%5D-EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1">EC2 메모리 부족</a></li>
 
 </ul>
-<h3>DB</h3>
+<h3>💚DB</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EC%A0%95%EC%B1%85%EB%B3%80%EA%B2%BD%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-DB-%EC%84%A4%EA%B3%84">정책변경을 고려한 DB 설계</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-DB%EC%97%90-import-%EA%B9%A8%EC%A7%90">크롤링 데이터 DB에 import 깨짐</a></li>
