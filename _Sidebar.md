@@ -52,7 +52,7 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%8A%AC%EB%9E%98%EC%8B%9C">💙 카테고리 슬래시</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%9D%80-%EC%95%84%EB%8B%88%EA%B3%A0-%EA%B9%83-%EA%BF%80%ED%8C%81">💙 트러블은 아니고 깃 꿀팁</a></li>
 </ul>
----
+
 
 <h1>📚Study Note</h1>
 <h3>💜백 참고자료</h3>
