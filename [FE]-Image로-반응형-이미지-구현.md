@@ -13,7 +13,7 @@
         
         ## fill
         
-        ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c63dc5ab-327e-4e77-a280-de13ad938aa4/8d1d404a-6cca-4ee9-9c9b-97dd2126c784/Untitled.png)
+        ![image](https://github.com/3-isekaiSSG/isekai-be/assets/49335804/1f7b6942-e202-4c70-9d16-3378783a862d)
         
         - fill은 width나 height값을 대신하여 이미지를 상위 요소에 맞게 채운다.
         - 상위 요소는 **relative, fixed, absolute**로 스타일을 할당해야 하고, Image는 absolute 스타일이 자동으로 할당된다.
