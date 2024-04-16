@@ -47,5 +47,16 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-JWT-%EC%84%A4%EC%A0%95-(Access)">💙 JWT 설정 (Access)</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Redis-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90">💙 Redis 기본 개념</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC">💙 무중단 배포</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-JWT-%ED%86%A0%ED%81%B0-%EB%B3%B4%EC%95%88%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC">💙 JWT 토큰 보안에 대한 고민
+</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Redis-%EC%84%A4%EC%B9%98">💙 Redis 설치</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Nginx---%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%97%B0%EA%B2%B0-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">💙 Nginx 도메인 연결 참고자료</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Entity-%EC%83%9D%EC%84%B1-%EC%98%88%EC%8B%9C"></a>💙 Entity 생성 예시</li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-@OnetoMany-%EC%82%AC%EC%9A%A9%EC%9D%84-%EC%A7%80%EC%96%91%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">💙 @OnetoMany 사용을 지양하는 이유</a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+
 </li>
 </ul>
