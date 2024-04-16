@@ -48,7 +48,7 @@ throw new CustomException(ErrorCode.NO_AUTHORITY);
 <p>Enum 형태로 Custom Error Code를 추가할 수 있습니다.</p>
 <p>우리 프로젝트에 맞는 공통적인 에러 코드 + 메세지가 있다면 추가하도록 합시당</p>
 <h1>✅ 확장성</h1>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/c63dc5ab-327e-4e77-a280-de13ad938aa4/1e45638a-bd83-4add-b710-d9708f042f37/Untitled.png" alt="Untitled"></p>
+<p><img src="https://github.com/3-isekaiSSG/isekai-be/assets/49335804/10cfc228-efa8-4cd7-96e5-b399cb99e5de" alt="Untitled"></p>
 <p>현재는 <code>ErrorDto</code>가 상태코드(<code>status</code>)와 메세지(<code>message</code>)만을 필드로 가지지만, 필요에 따라 에러 발생 시간 등 다른 정보들도 포함할 수 있습니다.</p>
 <p>필요하다면 고려해보는걸로 ,,!</p>
 <!-- notionvc: 9f7c3e99-fde1-44dc-b49f-ffef17c73eab --><!--EndFragment-->
