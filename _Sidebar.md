@@ -45,8 +45,12 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-redirect">💙 카테고리 redirect</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D--%E2%A8%AF-useSearchParams()-should-be-wrapped-in-a-suspense-boundary-%E2%80%A6">💙 ⨯ useSearchParams() should be wrapped in a suspense boundary …</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Link-%EB%8F%99%EC%A0%81-%EC%BF%BC%EB%A6%AC-%EC%8A%A4%ED%8A%B8%EB%A7%81">💙 Link 동적 쿼리 스트링</a></li>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD-%ED%9B%84-CSS-%EB%A8%B9%ED%86%B5">💙 폴더 구조 변경 후 CSS 먹통</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-dialog%EB%A1%9C-%EC%A0%84%EC%B2%B4%ED%99%94%EB%A9%B4-%EB%AA%A8%EB%8B%AC-%EB%A7%8C%EB%93%A4%EA%B8%B0">💙 dialog로 전체화면 모달 만들기</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-url%EC%97%90-%EC%8A%AC%EB%9E%98%EC%8B%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">💙 url에 슬래시 문자열 사용하기</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Recoil-LocalStorage">💙 Recoil LocalStorage</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%8A%AC%EB%9E%98%EC%8B%9C">💙 카테고리 슬래시</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%9D%80-%EC%95%84%EB%8B%88%EA%B3%A0-%EA%B9%83-%EA%BF%80%ED%8C%81">💙 트러블은 아니고 깃 꿀팁</a></li>
 
 
 </ul>
