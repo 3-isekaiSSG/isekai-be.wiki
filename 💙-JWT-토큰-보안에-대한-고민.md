@@ -48,7 +48,7 @@ refresh token을 탈취당할 위험때문에 사용하지 않는다 쳐도, acc
     - refresh token은 서버측:redis
         - 클라이언트에 전송할 때는 HttpOnly + secure 쿠키로 보낸다 ?
             
-            ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/c63dc5ab-327e-4e77-a280-de13ad938aa4/4ae58b2f-a109-41da-8b6b-c8e44199434b/Untitled.png)
+            ![image](https://github.com/3-isekaiSSG/isekai-be/assets/49335804/064b68c6-a225-43f2-82f2-e4b7588bbac2)
             
     - access token 만료 기간을 짧게 가져간다. (10분?)
     - access token이 만료되어 refresh token을 사용해 재발급 시마다 refresh token도 교체하고, 기존 정보를 삭제한다. (refresh token이 탈취당했을 시 긴 만료기간동안 사용하는 것을 방지한다.)
