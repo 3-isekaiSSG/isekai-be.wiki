@@ -1,0 +1,1 @@
+[[Spring] QueryDsl gradle 설정 (Spring boot 3.x , 2.x ) (1)](https://velog.io/@wonizizi99/Spring-QueryDsl-gradle-설정-Spring-boot-3.0-이상)
