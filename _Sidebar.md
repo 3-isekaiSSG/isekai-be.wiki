@@ -39,9 +39,15 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%ED%8C%8C%EB%B9%84%EC%BD%98-%EC%95%88%EB%82%98%EC%98%AC%EB%95%8C---%ED%99%94%EB%A9%B4%EC%97%90-%EC%88%98%EC%A0%95%EC%82%AC%ED%95%AD-%EB%B0%98%EC%98%81-%EC%95%88%EB%90%A8">💙 파비콘 안나올때 화면에 수정사항 반영 안됨</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-ESLint-Airbnb-typescript-%EC%A0%81%EC%9A%A9-%EC%8B%9C-%EC%98%A4%EB%A5%98">💙 ESLint Airbnb typescript 적용 시 오류</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-shell-%ED%8A%B9%EC%88%98%EB%AC%B8%EC%9E%90-(%EC%82%AC%EC%86%8C%ED%95%A8-%EC%A3%BC%EC%9D%98)">💙 shell 특수문자 (사소함 주의)</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Image%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B5%AC%ED%98%84">Image로 반응형 이미지 구현</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Image%EB%A1%9C-%EB%B0%98%EC%9D%91%ED%98%95-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EA%B5%AC%ED%98%84">💙 Image로 반응형 이미지 구현</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-window-%EA%B0%9D%EC%B2%B4%EC%97%90-%EC%A0%91%EA%B7%BC%ED%95%98%EA%B8%B0">💙 window 객체에 접근하기</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Params-%ED%95%9C%EA%B8%80-%EB%B6%99%EC%9D%B4%EA%B8%B0">💙 Params 한글 붙이기</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-redirect">💙 카테고리 redirect</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D--%E2%A8%AF-useSearchParams()-should-be-wrapped-in-a-suspense-boundary-%E2%80%A6">💙 ⨯ useSearchParams() should be wrapped in a suspense boundary …</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BFE%5D-Link-%EB%8F%99%EC%A0%81-%EC%BF%BC%EB%A6%AC-%EC%8A%A4%ED%8A%B8%EB%A7%81">💙 Link 동적 쿼리 스트링</a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+
 
 </ul>
 <h1>📚Study Note</h1>
