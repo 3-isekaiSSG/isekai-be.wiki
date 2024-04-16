@@ -51,12 +51,14 @@
 </a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Redis-%EC%84%A4%EC%B9%98">💙 Redis 설치</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Nginx---%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%97%B0%EA%B2%B0-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">💙 Nginx 도메인 연결 참고자료</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Entity-%EC%83%9D%EC%84%B1-%EC%98%88%EC%8B%9C"></a>💙 Entity 생성 예시</li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Entity-%EC%83%9D%EC%84%B1-%EC%98%88%EC%8B%9C">💙 Entity 생성 예시</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-@OnetoMany-%EC%82%AC%EC%9A%A9%EC%9D%84-%EC%A7%80%EC%96%91%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0">💙 @OnetoMany 사용을 지양하는 이유</a></li>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
-    <li><a href=""></a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Pre%E2%80%90signed-URL%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-S3-%EC%97%85%EB%A1%9C%EB%93%9C">💙 Pre‐signed URL을 이용한 S3 업로드</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-QueryDsl-gradle-%EC%84%A4%EC%A0%95-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">💙 QueryDsl gradle 설정 참고자료</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-@Builder%EC%9D%98-%EC%9C%84%EC%B9%98-%E2%80%90-%ED%81%B4%EB%9E%98%EC%8A%A4-or-%EC%83%9D%EC%84%B1%EC%9E%90">💙 @Builder의 위치 ‐ 클래스 or 생성자</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-findTopByOrderByCountDesc();">💙 findTopByOrderByCountDesc();</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%ED%83%80%EC%9E%84%EC%A1%B4-%EC%84%A4%EC%A0%95">💙 컨테이너 타임존 설정</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EB%A9%94%EC%86%8C%EB%93%9C-PUT,-PATCH">💙 HTTP 메소드 PUT, PATCH</a></li>
 
 </li>
 </ul>
