@@ -24,6 +24,7 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%EC%8A%A4%EC%9B%A8%EA%B1%B0-%EB%82%B4%EB%B6%80-%EC%84%9C%EB%B2%84-%EC%97%90%EB%9F%AC">스웨거 내부 서버 에러</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI%7CCD%5D-swagger-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%95%88-%EB%90%A8">swagger 사이트 렌더링 안 됨</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI%7CCD%5D-Jenkins-%EC%9A%A9%EB%9F%89-%EA%B0%80%EB%93%9D%EC%B0%B8">Jenkins 용량 가득참</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BCI%7CCD%5D-EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1">EC2 메모리 부족</a></li>
 
 </ul>
 <h3>DB</h3>
@@ -34,3 +35,7 @@
 </ul>
 
 <h1>📚Study Note</h1>
+<h3>BE</h3>
+<ul>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C">💙 HTTP 상태코드</a></li>
+</ul>
