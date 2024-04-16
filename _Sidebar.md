@@ -45,7 +45,7 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Error-Handling-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95">💙 Error Handling 설정 및 사용법</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-ufw-%ED%8F%AC%ED%8A%B8-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0">💙 ufw 포트 설정하기</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-JWT-%EC%84%A4%EC%A0%95-(Access)">💙 JWT 설정 (Access)</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Redis-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90"></a>💙 Redis 기본 개념</li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Redis-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90">💙 Redis 기본 개념</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EB%AC%B4%EC%A4%91%EB%8B%A8-%EB%B0%B0%ED%8F%AC">💙 무중단 배포</a></li>
 </li>
 </ul>
