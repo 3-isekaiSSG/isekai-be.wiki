@@ -43,7 +43,7 @@ throw new CustomException(ErrorCode.NO_AUTHORITY);
 </code></pre>
 <p>와 같이 사용할 수 있습니다.</p>
 <h3>ErrorCode 추가</h3>
-<p>![image](https://github.com/3-isekaiSSG/isekai-be/assets/49335804/dc90a199-08c2-4780-8c7d-5799afc9afbc)
+<p><img src="https://github.com/3-isekaiSSG/isekai-be/assets/49335804/dc90a199-08c2-4780-8c7d-5799afc9afbc" alt="Untitled">
 </p>
 <p>Enum 형태로 Custom Error Code를 추가할 수 있습니다.</p>
 <p>우리 프로젝트에 맞는 공통적인 에러 코드 + 메세지가 있다면 추가하도록 합시당</p>
