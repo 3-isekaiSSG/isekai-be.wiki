@@ -92,10 +92,10 @@
 
 ---
 
-[[참고포스팅1](https://velog.io/@inhwa1025/Redis-Redis%EB%9E%80-Redis%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%8A%B9%EC%A7%95)](https://velog.io/@inhwa1025/Redis-Redis%EB%9E%80-Redis%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%8A%B9%EC%A7%95)
+[참고포스팅1](https://velog.io/@inhwa1025/Redis-Redis%EB%9E%80-Redis%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%8A%B9%EC%A7%95)
 
-[[참고포스팅2](https://ittrue.tistory.com/317)](https://ittrue.tistory.com/317)
+[참고포스팅2](https://ittrue.tistory.com/317)](https://ittrue.tistory.com/317)
 
-[[참고포스팅3](https://upcurvewave.tistory.com/354)](https://upcurvewave.tistory.com/354)
+[참고포스팅3](https://upcurvewave.tistory.com/354)](https://upcurvewave.tistory.com/354)
 
-[[참고포스팅4](https://velog.io/@cofreeman/JWT-%EC%99%80-Redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)](https://velog.io/@cofreeman/JWT-%EC%99%80-Redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
+[참고포스팅4](https://velog.io/@cofreeman/JWT-%EC%99%80-Redis-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
