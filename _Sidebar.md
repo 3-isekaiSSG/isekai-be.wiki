@@ -35,10 +35,17 @@
     <li><a href=""></a></li>
 
 <h1>📚Study Note</h1>
-<h3>BE</h3>
+<h3>💙백 참고자료</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C">💙 HTTP 상태코드</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%84%A4%EA%B3%84">💙 HTTP 메서드 설계</a>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">💙 소셜 로그인 참고자료</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-IntelliJ-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95">💙 IntelliJ 환경변수 설정</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-AOP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%9C%EA%B0%84-%EC%B8%A1%EC%A0%95">💙 AOP를 이용한 시간 측정</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-Error-Handling-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95">💙 Error Handling 설정 및 사용법</a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
+    <li><a href=""></a></li>
 </li>
 </ul>
