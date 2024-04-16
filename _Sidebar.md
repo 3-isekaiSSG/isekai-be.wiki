@@ -1,14 +1,13 @@
 <h1><a href="https://github.com/3-isekaiSSG/isekai-be/wiki">Home</a></h1>
 
 <h1>💥Trouble Shooting</h1>
-    <li><a href=""></a></li>
 <h3>❤️AWS</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BAWS%5D-authorized_keys-%ED%8C%8C%EC%9D%BC-%EC%82%AD%EC%A0%9C-%ED%9B%84-EC2-%EC%A0%91%EC%86%8D-%EB%B6%88%EA%B0%80">❤️authorized_keys 파일 삭제 후 EC2 접속 불가</a></li>
 </ul>
 <h3>🧡BE</h3>
 <ul>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-Access-Denied-Error">Access Denied Error</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-Access-Denied-Error">🧡Access Denied Error</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-IntelliJ-%EC%9E%90%EB%8F%99%EC%99%84%EC%84%B1-%EC%95%88-%EB%90%A8">🧡IntelliJ 자동완성 안 됨</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-JWT-%EC%84%9C%EB%AA%85%ED%82%A4-%ED%81%AC%EA%B8%B0-%EB%B6%88%EC%B6%A9%EB%B6%84">🧡JWT 서명키 크기 불충분</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BBE%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-capcha-%EC%B0%A8%EB%8B%A8">🧡크롤링 capcha 차단</a></li>
@@ -29,13 +28,17 @@
 </ul>
 <h3>💚DB</h3>
 <ul>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EC%A0%95%EC%B1%85%EB%B3%80%EA%B2%BD%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-DB-%EC%84%A4%EA%B3%84">정책변경을 고려한 DB 설계</a></li>
-    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-DB%EC%97%90-import-%EA%B9%A8%EC%A7%90">크롤링 데이터 DB에 import 깨짐</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%EC%A0%95%EC%B1%85%EB%B3%80%EA%B2%BD%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%9C-DB-%EC%84%A4%EA%B3%84">💚정책변경을 고려한 DB 설계</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-DB%EC%97%90-import-%EA%B9%A8%EC%A7%90">💚크롤링 데이터 DB에 import 깨짐</a></li>
 
 </ul>
+    <li><a href=""></a></li>
 
 <h1>📚Study Note</h1>
 <h3>BE</h3>
 <ul>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EC%83%81%ED%83%9C%EC%BD%94%EB%93%9C">💙 HTTP 상태코드</a></li>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EB%A9%94%EC%84%9C%EB%93%9C-%EC%84%A4%EA%B3%84">💙 HTTP 메서드 설계</a>
+    <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EC%86%8C%EC%85%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">💙 소셜 로그인 참고자료</a></li>
+</li>
 </ul>
