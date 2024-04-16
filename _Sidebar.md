@@ -32,7 +32,6 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-DB%EC%97%90-import-%EA%B9%A8%EC%A7%90">💚크롤링 데이터 DB에 import 깨짐</a></li>
 
 </ul>
-    <li><a href=""></a></li>
 
 <h1>📚Study Note</h1>
 <h3>💙백 참고자료</h3>
@@ -60,5 +59,4 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%ED%83%80%EC%9E%84%EC%A1%B4-%EC%84%A4%EC%A0%95">💙 컨테이너 타임존 설정</a></li>
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%F0%9F%92%99-HTTP-%EB%A9%94%EC%86%8C%EB%93%9C-PUT,-PATCH">💙 HTTP 메소드 PUT, PATCH</a></li>
 
-</li>
 </ul>
