@@ -30,7 +30,7 @@
     <li><a href="https://github.com/3-isekaiSSG/isekai-be/wiki/%5BDB%5D-%ED%81%AC%EB%A1%A4%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-DB%EC%97%90-import-%EA%B9%A8%EC%A7%90">💚크롤링 데이터 DB에 import 깨짐</a></li>
 
 </ul>
-    <li><a href=""></a></li>
+
 
 <h3>💙FE</h3>
 <ul>
